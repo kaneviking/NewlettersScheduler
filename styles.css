@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Courier New", monospace;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  padding: 24px;
+}
+
+h1 {
+  font-size: 1.6rem;
+  letter-spacing: 2px;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  color: #888;
+  margin-bottom: 20px;
+}
+
+/* ── Stats panel ── */
+.stats-panel {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 6px;
+  padding: 16px 20px;
+  margin-bottom: 24px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.stats-panel h2 {
+  width: 100%;
+  font-size: 0.85rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 4px;
+}
+
+.stat-item {
+  background: #0f3460;
+  border-radius: 4px;
+  padding: 6px 12px;
+  font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.stat-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.stat-count {
+  font-weight: bold;
+  color: #fff;
+}
+
+/* ── Batch cards ── */
+.batch {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin-bottom: 14px;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.batch-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #0f3460;
+}
+
+.batch-number {
+  font-size: 0.75rem;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.batch-time {
+  font-size: 0.75rem;
+  color: #fff;
+  font-weight: bold;
+}
+
+/* ── Subscriber rows ── */
+.subscriber {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 0;
+  font-size: 0.82rem;
+  color: #ccc;
+  border-bottom: 1px dotted #1e3a5f;
+}
+
+.subscriber:last-child {
+  border-bottom: none;
+}
+
+.sub-id {
+  color: #555;
+  min-width: 34px;
+  font-size: 0.75rem;
+}
+
+.sub-name {
+  min-width: 120px;
+  color: #ddd;
+}
+
+.sub-email {
+  flex: 1;
+  word-break: break-all;
+}
+
+.provider-badge {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  color: #fff;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* ── Progress bar ── */
+.progress-bar-wrap {
+  background: #0f3460;
+  border-radius: 4px;
+  height: 6px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #e94560, #0f3460);
+  width: 0%;
+  transition: width 0.4s ease;
+}
+
+/* ── Done panel ── */
+.done-panel {
+  background: #0d3b2e;
+  border: 1px solid #1a7a50;
+  border-radius: 6px;
+  padding: 16px 20px;
+  color: #4ecca3;
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
+
+/* ── Partial batch warning ── */
+.partial-note {
+  font-size: 0.7rem;
+  color: #e9c46a;
+  margin-left: 6px;
+}
